@@ -11,12 +11,10 @@ if ($page === '' || $page === 'index.php') {
     $controller = new HomeController();
     $controller->index();
 } else {
-    // http_response_code(404);
-    echo '404';
+    http_response_code(404);
+    echo "Страница не найдена";
+    die();
 }
-// echo '<pre>';
-// print_r($serv);
-// echo '</pre>';
 
 function pre($var)
 {
